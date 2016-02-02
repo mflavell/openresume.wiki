@@ -1,9 +1,15 @@
-OpenResume is a simple one page resume site using jquery
+# OpenResume
 
-To deploy:
+OpenResume is a simple one page resume site using jquery.
 
-1) Update text.js with your resume data.
-2) Replace matt.jpg in images with your mugshot.
-3) Preview your page
-4) Adjust index.css to fix and alignment issues
-5) Upload to your website.
+## To deploy:
+
+* Update text.js with your resume data.
+
+* Replace matt.jpg in images with your mugshot.
+
+* Preview your page
+
+* Adjust index.css to fix and alignment issues
+
+* Upload to your website.
